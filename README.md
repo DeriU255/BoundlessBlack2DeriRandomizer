@@ -24,10 +24,7 @@ Your original ROM is never touched: a new `.nds` is written, with a `.txt` besid
 - **[Kaphotics / kwsch](https://github.com/kwsch/pk3DS)** — creator and maintainer of the original pk3DS.
 - **[adhfult](https://github.com/adhfult/pk3DS-but-mostly-for-USUM)** — *pk3DS (But Extremely Catered Towards USUM)*.
 - **[TingleyWJ / Axyn](https://github.com/TingleyWJ/pk3DS)** — prior pk3DS fork work.
-- **Aqua_** and the community of the **[Pokémon USUM Expansion Mod](https://gamebanana.com/wips/102511)**.
-- **[PKHeX](https://github.com/kwsch/PKHeX)** — official localized species, item and ability names.
-- **[Maikikii](https://www.youtube.com/@Maikikii)** — evolution preset design.
-- **[Nifyr / Imposter's Ordeal](https://github.com/Nifyr/Imposters-Ordeal)**, **[Aldo796 / BDSP-Randomizers](https://github.com/Aldo796/BDSP-Randomizers)**, **[AssetsTools.NET](https://github.com/nesrak1/AssetsTools.NET)** and the **[Luminescent Platinum](https://github.com/Luminescent-Platinum) team** — references and libraries behind DeriPk3DS.
+- **[PKHeX](https://github.com/kwsch/PKHeX)** — species names, used to read Boundless's Pokémon past Gen 5.
 - **[Voliol / UPRZX](https://github.com/Voliol/universal-pokemon-randomizer-zx)** — the *Sensible* held items algorithm.
 - **Deri255** — DeriPk3DS and this randomizer.
 
