@@ -1,5 +1,13 @@
 <h1 align="center">Boundless Black 2 Randomizer</h1>
 
+<p align="center">
+  by <b>Deri255</b> ·
+  <a href="https://x.com/Deri255">X</a> ·
+  <a href="https://www.instagram.com/deri255/">Instagram</a> ·
+  <a href="https://www.youtube.com/@deri255tv/videos">YouTube</a> ·
+  <a href="https://www.tiktok.com/@deri255_">TikTok</a>
+</p>
+
 A small randomizer for **[Pokémon Boundless Black 2](https://pokemonboundlessblack2.com/)**, built on DeriPk3DS (a fork of pk3DS). English by default, Spanish under *Options > Language*.
 
 It only opens Boundless Black 2 (any version or language). A plain Black 2 is refused; patch it first from the [official download page](https://magickappy.github.io/boundless-black-2/download/). This program does not patch anything.
